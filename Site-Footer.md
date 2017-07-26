@@ -68,6 +68,9 @@ This is a list of links to social media accounts. Create a menu and name it Soci
 * Bitbucket
 * RSS feed
 
+### For Developers
+The icons Font Awesome icons added with CSS. The css file containing all icons is css/isu-social.css. It is not recommended to modify this file directly. Instead use a sub-theme. More social media platforms may be supported in future updates.
+
 ## Footer Legal Block
 This block contains Iowa State University's copyright. Create a Custom Block and name it Footer Legal Block. 
 
