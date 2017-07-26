@@ -1,0 +1,13 @@
+This theme is a working draft of the Drupal 8 version of the ISU Theme. Details on the ISU Theme project can be found at [theme.iastate.edu](https://www.theme.iastate.edu/).
+
+## This Drupal 8 theme is intended to:
+
+* Adhere to accessibility best practices
+* Be responsive
+* Be consistent with ISU Theme design and ISU Marketing branding rules
+* Style features and functionality that comes with a basic Drupal 8 installation 'out of the box'
+* Be easy to sub-theme
+
+## Theme details:
+
+* Built with Bootstrap 4
