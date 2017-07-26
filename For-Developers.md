@@ -12,6 +12,8 @@ The first layer of CSS is Bootstrap 4:
 * bootstrap-reboot.min.css
 * bootstrap-min.css
 
+NOTE: As of July 26, 2017 Bootstrap 4 is in alpha. Test carefully when using Bootstrap 4 components.
+
 The next level are theme CSS files
 * base.css - HTML element styling and CSS reset overrides
 * layout.css - A few styles for larger scope layout/positioning
