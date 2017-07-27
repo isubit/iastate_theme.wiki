@@ -22,11 +22,11 @@ isu-navbar.html.twig is a Drupal 8 Partial Template and is included in templates
 
     {# The ISU Navbar may be disabled in theme settings #}
     {% if isu_navbar %}
-      {% include '@d8iastate/parts/isu-navbar.html.twig' %}
+      {% include '@iastate_theme/parts/isu-navbar.html.twig' %}
     {% endif %}
 
 ### How to include the css and js files
-The required css and js files must be added in the d8iastate.libraries.yml file. 
+The required css and js files must be added in the iastate_theme.libraries.yml file. 
 
     global-css:
       css:
