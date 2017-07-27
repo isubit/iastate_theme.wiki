@@ -80,6 +80,7 @@ Please use this exact content:
 
 ## Legal Menu
 This Menu Block must contain required Iowa State University legal links. Create a Menu and name it Legal Menu. Use the following links in this order: 
-2. Non-discrimination Policy - http://www.policy.iastate.edu/policy/discrimination
-3. Privacy Policy - http://www.policy.iastate.edu/electronicprivacy
-1. Digital Access & Accessibility - https://www.digitalaccess.iastate.edu/ 
+
+1. Non-discrimination Policy - http://www.policy.iastate.edu/policy/discrimination
+2. Privacy Policy - http://www.policy.iastate.edu/electronicprivacy
+3. Digital Access & Accessibility - https://www.digitalaccess.iastate.edu/ 
