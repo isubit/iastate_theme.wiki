@@ -4,7 +4,7 @@ Per the [ISU Theme components](https://www.theme.iastate.edu/components/), this 
 This Site Navbar contains two Regions which should contain the required Blocks
 * Header First
     * Site Branding (System Block)
-* Header Section - appears on the left
+* Header Second - appears on the left
     * Search (Forms - comes with Drupal 8 installation)
     * Site Links (Menu - must be created)
 
