@@ -6,7 +6,7 @@ This theme is a working draft of the Drupal 8 version of the ISU Theme. Details 
 * Be responsive
 * Be consistent with ISU Theme design and ISU Marketing branding rules
 * Style features and functionality that comes with a basic Drupal 8 installation 'out of the box'
-* Be easy to sub-theme
+* Be easy to customize with a subtheme
 
 ## Theme details:
 
