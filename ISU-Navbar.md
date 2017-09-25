@@ -1,24 +1,23 @@
 Per the [ISU Theme components](https://www.theme.iastate.edu/components/), this theme includes the black ISU Navbar. 
 
-This is the black bar that appears at the top of many ISU sites, and contains important links for the university as a whole, like the directory and sign-ons. It is recommended that all ISU sites include this menu, and not to make any changes to it.
+This is the black bar that appears at the top of many ISU websites, and contains important links for the university as a whole like the directory and sign-ons. It is recommended that all ISU websites include this menu unmodified.
 
 ## How to enable/disable
-The ISU Drupal theme comes with this menu active by default. It can be toggled on and off in the theme Settings.
-1. From the admin menu > Appearance
-2. If the ISU Theme is active and set as default, click 'Settings'
-3. Under ISU Theme Settings, check/uncheck 'Show ISU navbar'
-4. 'Save configuration'
+The IASTATE theme comes with this menu active by default. It can be toggled on and off in the theme Settings.
+1. From the admin menu > Appearance > Settings > IASTATE Theme
+2. Under ISU Theme Settings, check/uncheck 'Show ISU navbar'
+3. 'Save configuration'
 
 ## For Developers
-The ISU Navbar has been built to be as modular as possible to make it easy to update, and to avoid any conflicts with sub-themes or dependences.
+The ISU Navbar has been built to be as modular as possible to make it easy to update, and to avoid any conflicts with subthemes or dependences.
 
 ### Required files for the ISU Navbar:
 * css/isu-navbar.css
 * js/isu-navbar.js
 * template/parts/isu-navbar.html.twig
 
-### How to include the html.twig file
-isu-navbar.html.twig is a Drupal 8 Partial Template and is included in templates/layout/page.html.twig
+### How to include isu-navbar.html.twig file
+isu-navbar.html.twig is a Drupal 8 partial template and is included in templates/layout/page.html.twig
 
     {# The ISU Navbar may be disabled in theme settings #}
     {% if isu_navbar %}
