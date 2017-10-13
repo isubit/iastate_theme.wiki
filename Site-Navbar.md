@@ -20,7 +20,7 @@ This is a Menu Block, and intended to highlight 1-3 important utility links. Thi
 To create a menu: 
 1. Structure > Menus > + Add Menu
 2. Name the menu Site Links. The machine name must be site_links
-3. + Add Link. No more than three links are recommended
+3. 'Add Link'. No more than three links are recommended
 
 To place the menu:
 1. Structure > Block Layout
