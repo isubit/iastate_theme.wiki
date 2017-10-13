@@ -1,21 +1,9 @@
-The footer structure follows the guidelines at [ISU Theme recommends](https://www.theme.iastate.edu/components/#doc-footer-site) for layout and default content.
+The footer structure follows the guidelines [ISU Theme recommends](https://www.theme.iastate.edu/components/#doc-footer-site) for layout and default content.
 
-1. Affiliates & Associates
-2. Contact
-3. Social
-4. Legal
-
-This theme uses the following Blocks in Regions:
-1. Footer First
-    1. Footer Associates Block (Custom)
-    2. Associates Menu (Menu)
-2. Footer Second
-    1. Footer Contact Block (Custom)
-3. Footer Third
-    1. Social Menu (Menu)
-4. Footer Fourth
-    1. Footer Legal Block (Custom)
-    2. Legal Menu (Menu)
+1. ISU Logo and links to **affiliates & associates**
+2. **Contact** information
+3. **Social media** links
+4. Required **legal** information: copyright and important links
 
 # How to update footer information
 1. Appearance > Settings > IASTATE Theme
@@ -23,10 +11,8 @@ This theme uses the following Blocks in Regions:
 3. 'Save configuration'
 4. You may need to clear cache to see your changes. Configuration > Performance
 
-You may need to create and configure these Blocks yourself.
-
 ### Supported social networks:
-This is a partial list of supported social networks. If a social media platform is not supported, no icon will appear.
+This is only a partial list of supported social networks. If a social media platform is not supported, no icon will appear.
 * Facebook
 * Instagram
 * Twitter
