@@ -28,6 +28,8 @@ To place the menu:
 3. Find 'Site Links' and 'Place Block'
 4. Uncheck 'Display title' and 'Save block'
 
+The Site Links menu does not support child links.
+
 
 
 
