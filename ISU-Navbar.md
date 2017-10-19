@@ -9,7 +9,7 @@ The IASTATE theme comes with this menu active by default. It can be toggled on a
 3. 'Save configuration'
 
 ## For Developers
-The ISU Navbar has been built to be as modular as possible to make it easy to update, and to avoid any conflicts with subthemes or dependences.
+The ISU Navbar has been built to be as modular as possible to make it easy to update, and to avoid any conflicts with subthemes or dependences. *By default, the IASTATE theme comes with these components already configured and ready to go.* This section just provides more details about how it's put together.
 
 ### Required files for the ISU Navbar:
 * css/isu-navbar.css
