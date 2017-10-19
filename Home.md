@@ -2,7 +2,7 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 
 ## This Drupal 8 theme is intended to:
 
-* Adhere to accessibility best practices
+* Adhere to accessibility best practices [Learn more at ISU's Digital Accessibility website.](https://www.digitalaccess.iastate.edu/)
 * Be responsive
 * Be consistent with ISU Theme design and ISU Marketing branding rules
 * Style features and functionality that comes with a basic Drupal 8 installation 'out of the box'
@@ -10,6 +10,6 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 
 ## Theme details:
 
-* Built with Bootstrap 4
+* Built with Bootstrap 4 CSS framework
 * Icons from Font Awesome
-* Requires jQuery
+* Requires jQuery (which is included with Drupal 8)
