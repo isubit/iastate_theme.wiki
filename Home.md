@@ -1,4 +1,4 @@
-This theme is a working draft of the Drupal 8 version of the ISU Theme. Details on the ISU Theme project can be found at [theme.iastate.edu](https://www.theme.iastate.edu/).
+This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme project can be found at [theme.iastate.edu](https://www.theme.iastate.edu/).
 
 ## This Drupal 8 theme is intended to:
 
