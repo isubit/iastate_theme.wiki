@@ -33,4 +33,4 @@ This is only a partial list of supported social networks. If a social media plat
 * RSS feed
 
 ## For Developers
-The icons Font Awesome icons added with CSS. The css file containing all icons is css/isu-social.css. It is not recommended to modify this file directly. Instead use a subtheme. More social media platforms may be supported in future updates.
+The Font Awesome icons added with CSS. The css file containing all icons is css/isu-social.css. It is not recommended to modify this file directly. Instead use a subtheme to add more. More social media platforms may be supported in future updates.
