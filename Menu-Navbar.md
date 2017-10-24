@@ -1,7 +1,7 @@
 Per the [ISU Theme components](https://www.theme.iastate.edu/components/#doc-navbar-menu), this is the grey main navigation bar below the red Site Navbar. Use this menu for 3 to 7 top level navigation items. We recommend no more than one level of child links, which makes it easier for users to find what they need.
 
 ## Customizing the Menu Navbar
-The 'Main navigation' Menu Block comes with Drupal 8, and the theme is configured to place it automatically. If, for some reason, you need to move or replace it, you can do so in the Block Layout UI.
+The 'Main navigation' Menu Block comes with Drupal 8. The theme is configured to place it automatically. If, for some reason, you need to move or replace it, you can do so in the Block Layout UI.
 
 1. Structure > Block Layout
 2. Find the 'Main navigation' block and move to the Menu Navbar region.
