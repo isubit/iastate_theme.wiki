@@ -6,10 +6,10 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 * Be responsive
 * Be consistent with ISU Theme design and ISU Marketing branding rules
 * Style features and functionality that comes with a basic Drupal 8 installation 'out of the box'
-* Be easy to customize with a subtheme
+* Be easy to customize with subthemes
 
 ## Theme details:
 
 * Built with Bootstrap 4 CSS framework
 * Icons from Font Awesome
-* Requires jQuery (which is included with Drupal 8)
+* Requires jQuery (included with Drupal 8)
