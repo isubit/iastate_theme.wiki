@@ -1,20 +1,20 @@
 ## Subtheme
-It is not recommended to modify this theme directly, because changes from theme updates may conflict with your customizations. Therefore, best practices for customizing Drupal 8 themes is to create a subtheme. How to work with Drupal 8 Subthemes: https://www.drupal.org/docs/8/theming-drupal-8/creating-a-drupal-8-sub-theme-or-sub-theme-of-sub-theme.
+It is not recommended to modify this theme directly, because changes from theme updates may conflict with your customizations. Therefore, it's best to customize Drupal 8 themes with subthemes. How to work with Drupal 8 Subthemes: https://www.drupal.org/docs/8/theming-drupal-8/creating-a-drupal-8-sub-theme-or-sub-theme-of-sub-theme.
 
 ### Subtheme Accessibility
 This theme is built to align as closely as possible with WCAG AA digital accessibility standards. It is the subtheme developer's responsibility to ensure any customizations with the subtheme are also WCAG AA compliant. Learn more about digital accessibility at [ISU's Digital Accessibility website](https://www.digitalaccess.iastate.edu/).
 
 ## CSS
-Whenever possible this theme complies with Drupal 8 CSS development standards: https://www.drupal.org/docs/develop/standards/css
+Whenever possible, this theme complies with Drupal 8 CSS development standards: https://www.drupal.org/docs/develop/standards/css
 
 The first layer of CSS is Bootstrap 4:
 * bootstrap-grid.min.css
 * bootstrap-reboot.min.css
 * bootstrap-min.css
 
-NOTE: As of August 10, 2017 Bootstrap 4 is in beta. Test carefully when using Bootstrap 4 components.
+NOTE: As of August 10, 2017, Bootstrap 4 is in beta. Test carefully when using Bootstrap 4 components.
 
-The next level are theme CSS files
+The next layers are theme CSS files
 * isu-navbar.css - Self-contained CSS to style the black ISU Navbar
 * base.css - HTML element styling and CSS overrides
 * layout.css - A few styles for larger scope layout/positioning
