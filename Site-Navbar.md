@@ -9,7 +9,7 @@ This Site Navbar contains two Regions which should contain the required Blocks.
     * Site Links (Menu - must be created)
 
 ### Site Branding
-This is a System block. The styling comes from the theme, and the content is collected in Configuration > System > Basic site settings
+This is a System block. The styling comes from the theme and the content is collected in Configuration > System > Basic site settings
 
 ### Search
 This Block is included with Drupal 8.
