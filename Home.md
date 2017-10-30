@@ -13,3 +13,7 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 * Built with Bootstrap 4 CSS framework
 * Icons from Font Awesome
 * Requires jQuery (included with Drupal 8)
+
+## Support
+
+* For questions and support, please contact websupport@iastate.edu
