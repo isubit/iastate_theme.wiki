@@ -1,0 +1,1 @@
+This theme includes support for official Iowa State University brand fonts: Nimbus Sans and Merriweather. For more information about how to use these fonts can be found at the IASTATE theme typography page: https://www.theme.iastate.edu/typography/
