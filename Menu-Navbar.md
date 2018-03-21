@@ -18,3 +18,5 @@ To enable dropdown menus:
 Dropdown menus open on click, so the parent link is not clickable. Be sure to include any pages in the menu in the dropdown menu itself.
 
 Why our theme uses click-to-open menus: http://markdotto.com/2012/02/27/bootstrap-explained-dropdowns/#behavior
+
+How to make dropdown menus open on hover: https://github.com/isubit/iastate_theme/wiki/Open-Menu-Dropdowns-on-Hover 
