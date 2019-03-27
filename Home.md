@@ -11,7 +11,7 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 ## Theme details:
 
 * Built with Bootstrap 4 CSS framework
-* Icons from Font Awesome
+* Icons from Font Awesome 4.7 https://fontawesome.com/v4.7.0/icons/
 * Requires jQuery (included with Drupal 8)
 
 ## Support
