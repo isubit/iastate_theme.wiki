@@ -1,4 +1,4 @@
-NOTE: As of [version 1.6](https://github.com/isubit/iastate_theme/releases/tag/1.6) this page is out of date. Dropdowns now open on hover by default.
+NOTE: As of [version 1.6](https://github.com/isubit/iastate_theme/releases/tag/1.6) **this page is depricated**. Dropdowns now open on hover by default.
 
 
 ***
