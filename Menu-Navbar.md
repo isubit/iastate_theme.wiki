@@ -12,11 +12,5 @@ The 'Main navigation' Menu Block comes with Drupal 8. The theme is configured to
 This theme supports one level of child links in the Menu Navbar.
 
 To enable dropdown menus:
-1. In the Block configuration for the Main navigation menu, set 'Number of levels to display' to 2.
-2. Individual menu items need to have 'Show as expanded' checked.
-
-Dropdown menus open on click, so the parent link is not clickable. Be sure to include any pages in the menu in the dropdown menu itself.
-
-Why our theme uses click-to-open menus: http://markdotto.com/2012/02/27/bootstrap-explained-dropdowns/#behavior
-
-How to make dropdown menus open on hover: https://github.com/isubit/iastate_theme/wiki/Open-Menu-Dropdowns-on-Hover 
+1. In the Block configuration for the Main navigation menu, set 'Number of levels to display' to `2`.
+2. Parent menu items need to have 'Show as expanded' checked.
