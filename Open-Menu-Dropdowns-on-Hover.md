@@ -1,3 +1,9 @@
+NOTE: As of [version 1.6](https://github.com/isubit/iastate_theme/releases/tag/1.6) this page is out of date. Dropdowns now open on hover by default.
+
+
+***
+
+
 By default, dropdown menus open on click. Why our theme uses click-to-open menus: http://markdotto.com/2012/02/27/bootstrap-explained-dropdowns/#behavior
 
 If you wish to customize your sub-theme so dropdown menus open on hover, here are instructions for a simple CSS-only implementation.
