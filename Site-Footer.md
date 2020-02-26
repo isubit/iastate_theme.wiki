@@ -12,7 +12,7 @@ The footer structure follows the guidelines [ISU Theme recommends](https://www.t
 4. You may need to clear cache to see your changes. Configuration > Performance
 
 ### Supported social networks:
-This is only a partial list of supported social networks. If a social media platform is not supported, no icon will appear.
+This is only a partial list of supported social networks. A full list can be found at the ISU Sites Help pages: [Available Social Media Icons](https://help.sites.iastate.edu/social-media-icons) If a social media platform is not supported, no icon will appear.
 * Facebook
 * Instagram
 * Twitter
