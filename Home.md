@@ -2,7 +2,7 @@ This theme is the Drupal 8 version of the ISU Theme. Details on the ISU Theme pr
 
 ## This Drupal 8 theme is intended to:
 
-* Adhere to accessibility best practices [Learn more at ISU's Digital Accessibility website.](https://www.digitalaccess.iastate.edu/)
+* Adhere to accessibility best practices
 * Be responsive
 * Be consistent with ISU Theme design and ISU Marketing branding rules
 * Style features and functionality that comes with a basic Drupal 8 installation 'out of the box'
